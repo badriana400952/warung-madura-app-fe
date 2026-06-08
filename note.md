@@ -1,0 +1,1 @@
+tinggal relasiikan transaksi item ke produk dan ke teansaksi
